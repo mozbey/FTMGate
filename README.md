@@ -10,6 +10,11 @@ harita, pusula ve listede gösterir. Yayın bağlantısı eklenirse digipeater o
 
 > APRS-IS'e paket vermek ve telsizden yayın yapmak için geçerli bir amatör telsiz belgesi ve çağrı işareti gerekir.
 
+## Kullanıcı kılavuzu
+
+[**FTMGate Kullanıcı Kılavuzu (PDF)**](FTMGate-Kullanici-Kilavuzu.pdf): kurulum, telsiz ayarları, bütün sayfalar, digipeater bağlantısı,
+Raspberry Pi ve sorun giderme.
+
 ## İndirme
 
 [**Son sürüm**](https://github.com/mozbey/FTMGate/releases/latest)
